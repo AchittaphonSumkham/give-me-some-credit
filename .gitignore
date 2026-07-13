@@ -1,0 +1,18 @@
+# Kaggle data - download from https://www.kaggle.com/c/GiveMeSomeCredit (see README)
+dataset/
+*.zip
+
+# Generated artifacts
+submission*.csv
+logs.log
+
+# Python / Jupyter
+.ipynb_checkpoints/
+__pycache__/
+
+# Editor / tooling
+.vscode/
+.claude/
+
+# Local-only project notes
+CLAUDE.md
